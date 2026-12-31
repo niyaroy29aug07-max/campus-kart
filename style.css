@@ -1,0 +1,10 @@
+.card1 {
+    border: 2px solid rgb(14, 14, 75);
+    border-radius: 10px;
+    padding: 16px;
+    width: 250px;
+    margin-bottom: 16px;
+    background-color: aliceblue;
+}
+.available {color: green;}
+.sold {color: red;}
